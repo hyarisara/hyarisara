@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there 👋, I'm Sara
 
-<!--
-**hyarisara/hyarisara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Computer Science student
+- Open-source contributor learner
+- Currently learning Linux & Data Analysis
 
-Here are some ideas to get you started:
+## Projects
+- [TLDR Contribution](https://github.com/hyarisara/tldr)
+- Smart Map Project (Raspberry Pi + interactive map)
+   Arduino smart greenhouse
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+- LinkedIn: [linkedin.com/in/hyarisara](https://linkedin.com/in/hyarisara)
+
