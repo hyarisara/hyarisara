@@ -7,8 +7,7 @@
 
 ## Projects
 - [TLDR Contribution](https://github.com/hyarisara/tldr)
-- Smart Map Project (Raspberry Pi + interactive map)
-   Arduino smart greenhouse
+- Smart greenhouse Project (Raspberry Pi + interactive map)
 
 ## Contact
 - LinkedIn: [linkedin.com/in/hyarisara](https://linkedin.com/in/hyarisara)
