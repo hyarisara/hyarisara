@@ -5,5 +5,5 @@
 - Computer Science student
 - Open-source contributor learner
 
-## LinkedIn [linkedin.com/in/hyarisara](https://linkedin.com/in/hyarisara)
+## LinkedIn [linkedin.com/in/hyarisara](https://linkedin.com/in/sara-alhyari)
 
